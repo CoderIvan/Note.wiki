@@ -1,1 +1,0 @@
-# [goroutine](http://www.sizeofvoid.net/goroutine-under-the-hood/)
